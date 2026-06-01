@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考分析师"
+  short_description: "分析项目需求与参考素材，生成统一创作方向"
+  default_prompt: "Use $reference-analyzer to analyze my project requirements and references, then produce a Project Bible and Director Brief."
